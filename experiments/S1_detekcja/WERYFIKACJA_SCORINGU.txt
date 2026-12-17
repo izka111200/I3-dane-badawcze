@@ -1,0 +1,12 @@
+Projekt I-3 - weryfikacja scoringu H1
+Data kontroli: 17.12.2026
+
+Porownano trzy zestawienia kontrolnego scoringu
+z koncowym plikiem H1_detekcja_20261212.csv.
+
+Run 1: zgodnosc 5/5 wierszy.
+Run 2: zgodnosc 5/5 wierszy.
+Run 3: zgodnosc 5/5 wierszy.
+
+Lacznie: zgodnosc 15/15 wierszy.
+Nie zmieniono wartosci wynikow H1.
