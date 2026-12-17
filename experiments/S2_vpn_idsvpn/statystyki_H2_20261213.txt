@@ -1,0 +1,20 @@
+=== ANALIZA H2 ===
+Liczba par: 30
+Nominalna przeplywnosc lacza: 1000 Mb/s
+Mediana throughput baseline: 936.30 Mb/s
+Mediana throughput VPN: 871.11 Mb/s
+Mediana RTT baseline: 1.1705 ms
+Mediana RTT VPN: 1.5185 ms
+VPN wzgledem nominalnego lacza: 87.11%
+Mediana delta RTT: 0.3475 ms
+Mediana throughput ratio: 0.9229
+Narzut VPN: 7.71%
+Wilcoxon RTT: p=1.86265e-09
+Wilcoxon throughput: p=0.00872683
+Kryterium RTT: True
+Kryterium throughput: True
+Progi ilosciowe H2 spelnione: True
+VPN wzgledem baseline: 92.29%
+Istotnosc RTT: True
+Istotnosc throughput: True
+Kryteria H2 wedlug PPB: True

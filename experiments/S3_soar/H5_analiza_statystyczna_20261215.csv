@@ -1,0 +1,17 @@
+metric,value
+n,30
+mean_s,7.917286666666667
+median_s,7.86285
+min_s,7.0852
+max_s,9.4477
+std_s,0.5118810905381977
+cv_pct,6.4653600670204066
+shapiro_w,0.9531746100249743
+shapiro_p,0.20546760727528035
+ci_method,Student t - CI sredniej
+ci95_lower_s,7.726147126169275
+ci95_upper_s,8.108426207164058
+median_criterion,1
+cv_criterion,1
+ci_criterion,1
+H5_accepted,1
